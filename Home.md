@@ -26,23 +26,23 @@ The board also has a safety switch that prevents the motors from turning on. The
 The board enabled users to make it at home with simple soldering techniques. It uses breakouts that are famous and available worldwide. Only two SMD resistors are required and it is not that hard to solder.
 
 
-## [Hardware Specification](https://github.com/HefnySco/OBAL/blob/main/HardwareSpecs.md "Hardware Specification")
+## [Hardware Specification](https://github.com/HefnySco/OBAL/wiki/01---Hardware-Specification "Hardware Specification")
 
 
-## [Raspberry Pi Wiring](https://github.com/HefnySco/OBAL/blob/main/RPIWiring.md "Raspberry Pi Wiring")
+## [Raspberry Pi Wiring](https://github.com/HefnySco/OBAL/wiki/02---RPI-Wiring "Raspberry Pi Wiring")
 
 
 
-## [Schematic & Board](https://github.com/HefnySco/OBAL/blob/main/Schematic_and_Board.md "Schematic & Board")
+## [Schematic & Board](https://github.com/HefnySco/OBAL/wiki/03---Schematic-&-Board "Schematic & Board")
 
-## [Board Pins & Wiring](https://github.com/HefnySco/OBAL/blob/main/BoardPins.md "How To Get")
+## [Board Pins & Wiring](https://github.com/HefnySco/OBAL/wiki/04---Board-Pins-&-Wiring "How To Get")
 
-## [Configuring Raspberry](https://github.com/HefnySco/OBAL/blob/main/ConfiguringRaspberry.md "Configuring Raspberry")
+## [Configuring Raspberry](https://github.com/HefnySco/OBAL/wiki/05---Configuring-Raspberry "Configuring Raspberry")
 
-## [Build and Install](https://github.com/HefnySco/OBAL/blob/main/SourceCode.md "Build and Install")
+## [Build and Install](https://github.com/HefnySco/OBAL/wiki/06---Build-and-Install "Build and Install")
 
 
-## [How To Get](https://github.com/HefnySco/OBAL/blob/main/HowToGet.md "How To Get")
+## [How To Get](https://github.com/HefnySco/OBAL/wiki/101---How-to-Get "How To Get")
 
 
 [![How to Build the Board](https://raw.githubusercontent.com/HefnySco/OBAL/main/images/youtube.png)](https://youtu.be/IYnP74YXaKA "How to Build the Board")
@@ -58,7 +58,7 @@ Please share your experience with this board to increase knowledge. Also please 
 ### [Ideas & Discussions](https://github.com/HefnySco/OBAL/discussions "Ideas & Discussions")
 
 
-### [OBAL GY-91 2022](https://github.com/HefnySco/OBAL/blob/main/OBAL_GY91.md "OBAL GY-91 ver 1.0")
+### [OBAL GY-91 2022](https://github.com/HefnySco/OBAL/wiki/102---Projects-Using-OBAL "OBAL GY-91 ver 1.0")
 
 
 THE DESIGN IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS DESIGN INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS DESIGN.
