@@ -36,7 +36,7 @@ you can compile using the following command
     ./waf plane
 
 
-
+**IMPORTANT:** If you are using OBAL_GY91 you need to apply [patch](https://github.com/HefnySco/OBAL/wiki/07---OBAL-GY91#how-to-update-code-to-gy-91)
 
 ## Deploy Binary
 
