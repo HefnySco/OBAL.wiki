@@ -20,7 +20,7 @@ If you already have the original OBAL board you can still use this sensor on it.
 
 
 
-The software installation and other sensors and wiring are all identical. There is no any change. However you need to compile Ardupilot to recognize the new sensors. That is why I created a new branch [here](https://github.com/HefnySco/ardupilot/tree/pr_OBAL_GY-91_v1 "here"). Changes are limited to two files. if you are familiar with git you can edit them manually into the master code or Ardupilot.
+The software installation and other sensors and wiring are all identical. There is no any change. However you need to compile Ardupilot to recognize the new sensors after applying a small [patch](https://raw.githubusercontent.com/HefnySco/OBAL/main/Software/patches/obal_gy91.patch) . Changes are limited to two files. if you are familiar with git you can edit them manually into the master code or Ardupilot.
 
 ## How to Update Code to GY-91
 
