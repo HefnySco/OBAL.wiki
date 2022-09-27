@@ -13,6 +13,10 @@ OBAL supports both PWM & PPM receivers. The are connected the same. The differen
 
 **Important Notice:** For GPS notice you should connect TX of the board to RX of the GPS & vice versa.
 
+## Safety Switch
+Please connect SAFETY_EN to an on/off switch. It will disable motors by blocking PWM signals to ESC. Even if ardupilot code arms motors, they will not spin as there is no signal reaches the motors when button if off. The SMD resistors also ensures that the motors turns off if RPI restarted accidently while motors are spinning.
+
+
 ## Powering the Board
 
 The board has two separate power lines:
