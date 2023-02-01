@@ -11,7 +11,7 @@ This slight modification reduces space occupied by the sensors and reduce number
 [![GY-91](https://raw.githubusercontent.com/HefnySco/OBAL/main/images/sensors/gy_91.jpeg "GY-91")](https://raw.githubusercontent.com/HefnySco/OBAL/main/images/sensors/gy_91.jpeg "GY-91")
 
 
-The overall performance is much the same as original OBAL. The whole point is now you can add extra BMP180 without I2C address conflict.
+The overall performance is much the same as original OBAL. The whole point is now you can add extra BMP180 without I2C address conflict. This board works best with RPI-Zero W 2, I do recommend using this combination together.
 
 
 If you already have the original OBAL board you can still use this sensor on it. But in this case you need to wire it externally. You will need to use CS1 of SPI1 as well. It is already available. Because OBAL is more like LEGO you can use any board with any sensor.
@@ -33,6 +33,12 @@ Please note that original OBAL is part of Ardupilot master code as well as relea
 
 Gerber file of OBAL_GY91 is [here](https://github.com/HefnySco/OBAL/tree/main/Hardware).
 One of many options is to fabricated [here](https://cart.jlcpcb.com/quote).
+
+
+**WARNING:** There are some fake GY-91 sensors on AliExpress. Make sure that you are using the correct sensor. The fake one -that I found- has red led instead of green, and has no magnetometer.
+
+
+
 
 
 
