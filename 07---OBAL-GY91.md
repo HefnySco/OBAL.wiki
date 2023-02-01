@@ -34,7 +34,7 @@ Gerber file of OBAL_GY91 is [here](https://github.com/HefnySco/OBAL/tree/main/Ha
 One of many options is to fabricated [here](https://cart.jlcpcb.com/quote).
 
 [![GY-91 Board]
-(https://raw.githubusercontent.com/HefnySco/OBAL/main/images/youtube_GY_91 Board.png)](https://youtu.be/AuAqvPPetR0 "GY-91 Board")
+(https://raw.githubusercontent.com/HefnySco/OBAL/main/images/youtube_GY_91_Board.png)](https://youtu.be/AuAqvPPetR0 "GY-91 Board")
 
 **WARNING:** There are some fake GY-91 sensors on AliExpress. Make sure that you are using the correct sensor. The fake one -that I found- has red led instead of green, and has no magnetometer.
 
