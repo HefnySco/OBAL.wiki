@@ -3,8 +3,9 @@
 
 [![How to Compile Ardupilot Software & Install it on Raspberry?](https://raw.githubusercontent.com/HefnySco/OBAL/main/images/youtube_how_to_Compile_AP_SW.png)](https://youtu.be/mYn49GbUL8Y "How to Compile Ardupilot Software & Install it on Raspberry?")
 
-** VERY IMPORTANT Raspberry Pi OS Lite (Legacy)**
-OBAL is tested on [Raspberry Pi OS Lite (Legacy)](https://www.raspberrypi.com/software/operating-systems/ "Raspberry Pi OS Lite (Legacy)"), IT DOES NOT WORK ON NEW VERSION BULLSEYE.
+**IMPORTANT** OBAL is tested on [Raspberry Pi OS Lite (Legacy)](https://www.raspberrypi.com/software/operating-systems/), Although Ardupilot can run on [Raspberry Bullseye-64bit](https://downloads.raspberrypi.org/raspios_lite_arm64/images/raspios_lite_arm64-2022-09-26/2022-09-22-raspios-bullseye-arm64-lite.img.xz) after this [PR-22418](https://github.com/ArduPilot/ardupilot/pull/22418), but you need to recombile Linux kernel to enable CONFIG_STRICT_DEVMEM. for more details about this topic pleae check my article [here](https://medium.com/@mohammad.hefny/running-ardupilot-on-raspberry-os-64-bullseye-832f7d28bc22).
+
+Remaining steps are the same for both OS-Legacy or OS-64.
 
 
 ## Download 
